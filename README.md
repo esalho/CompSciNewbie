@@ -6,3 +6,7 @@ Työn alla oleva repositorio/wiki tietojenkäsittelytieteen perusteista mahdolli
 
 - Näytönohjaimen toiminnan perusteet
 - Havainnollistavia kuvia komponenttien wiki-sivuille
+
+## Tulossa?
+
+- Erillinen verkkosivu, johon kootaan kaikki mahdolliset oppaat ja aineistot sekä jotakin extroja joita ei GitHubin wikissä voida esittää järkevästi
